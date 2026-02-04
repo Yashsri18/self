@@ -1,0 +1,218 @@
+:root {
+  --bg: #f8f0f4;
+  --card: rgba(255, 255, 255, 0.92);
+  --accent: #d62857;
+  --accent-dark: #b01f46;
+  --text: #2b1b1f;
+  --muted: #6a4a52;
+  --shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: var(--text);
+  background: #f8e6ee;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  overflow: hidden;
+}
+
+.collage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 2px;
+  z-index: 0;
+  transform: scale(1.03);
+  animation: collageZoom 18s ease-in-out infinite alternate;
+}
+
+.collage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: scale(1.02);
+  filter: saturate(1.05) contrast(1.03);
+}
+
+.collage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(248, 230, 238, 0.45), rgba(241, 214, 224, 0.55));
+}
+
+.collage img:nth-child(3n) {
+  transform: scale(1.04) rotate(-1.2deg);
+}
+
+.collage img:nth-child(4n) {
+  transform: scale(1.03) rotate(1.4deg);
+}
+
+.collage img:nth-child(5n) {
+  transform: scale(1.05) rotate(-0.8deg);
+}
+
+.card {
+  background: var(--card);
+  width: min(560px, 92vw);
+  padding: 36px 34px 40px;
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  position: relative;
+  overflow: visible;
+  z-index: 1;
+}
+
+.card::before,
+.card::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(214, 40, 87, 0.08);
+  z-index: 0;
+}
+
+.card::before {
+  top: -80px;
+  left: -60px;
+}
+
+.card::after {
+  bottom: -90px;
+  right: -70px;
+}
+
+.scene {
+  position: relative;
+  z-index: 1;
+  animation: fadeIn 0.6s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+  letter-spacing: 0.3px;
+}
+
+.sub {
+  margin: 0 0 26px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  min-height: 52px;
+}
+
+.btn {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn.yes {
+  background: var(--accent);
+  color: white;
+}
+
+.btn.yes:hover {
+  background: var(--accent-dark);
+}
+
+.btn.no {
+  background: #f3c0cf;
+  color: #6b2436;
+  position: relative;
+  left: auto;
+  top: auto;
+  transform: none;
+  transition: transform 0.2s ease, left 0.6s ease-in-out, top 0.6s ease-in-out;
+  will-change: left, top, transform;
+  z-index: 5;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+  text-align: left;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+input {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e8c6d1;
+  font-size: 1rem;
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+.footer {
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes collageZoom {
+  from {
+    transform: scale(1.02);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+@media (max-width: 480px) {
+  .buttons {
+    flex-direction: column;
+    min-height: 110px;
+  }
+
+
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Be My Valentine?</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="collage" aria-hidden="true">
+    <img src="PHOTO-2026-02-04-18-15-44.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_1.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_2.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_3.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_4.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_5.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_6.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_7.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_8.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_9.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_10.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_11.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_12.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_13.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_14.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_15.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_16.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_17.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_18.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_19.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_20.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_21.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_22.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_23.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_24.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_25.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_26.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_27.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_28.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_29.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_30.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_31.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_32.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_33.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_34.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_35.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_36.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_37.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_38.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_39.jpg" alt="" />
+    <img src="PHOTO-2026-02-04-18-15-44_40.jpg" alt="" />
+  </div>
+  <main class="card" aria-live="polite">
+    <div class="scene" data-step="ask">
+      <h1>Will you be my Valentine?</h1>
+      <p class="sub">I picked a cozy night just for us.</p>
+      <div class="buttons">
+        <button id="yesBtn" class="btn yes">Yes</button>
+        <button id="noBtn" class="btn no">No</button>
+      </div>
+    </div>
+
+    <div class="scene hidden" data-step="details">
+      <h1>Yay! Movie night?</h1>
+      <p class="sub">Tell me what you'd love to watch and snack on.</p>
+      <form id="detailsForm" class="form">
+        <label>
+          Movie you want to see
+          <input id="movieInput" name="movie" type="text" placeholder="Your pick" required />
+        </label>
+        <label>
+          Food you want to have
+          <input id="foodInput" name="food" type="text" placeholder="Your craving" required />
+        </label>
+        <button type="submit" class="btn yes">Send</button>
+      </form>
+    </div>
+
+    <div class="scene hidden" data-step="done">
+      <h1>It's a date!</h1>
+      <p class="sub" id="summaryText"></p>
+      <p class="footer">Can't wait for our Valentine movie night. Just send me the downloaded txt file on Whatsapp</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
